@@ -26,7 +26,6 @@ async def on_ready():
         print(f"Erro ao sincronizar comandos: {error}")
 
 
-@bot.event
 async def setup_hook():
     node = wavelink.Node(
         uri=f"{'https' if LAVALINK_SSL else 'http'}://{LAVALINK_HOST}:{LAVALINK_PORT}",
